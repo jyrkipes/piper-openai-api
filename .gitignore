@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+
+# Temporary files
+*.wav
+
+# IDE
+.vscode/
+.idea/
+
+# Models
+voices/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+piper-openai-api/
+│
+├── app/
+│   ├── __init__.py
+│   ├── main.py
+│   ├── config.py
+│   ├── wyoming_client.py
+│   ├── audio.py
+│   ├── models.py
+│   └── routes.py
+│
+├── tests/
+│
+├── Dockerfile
+├── pyproject.toml
+├── docker-compose.yml
+├── README.md
+├── LICENSE
+├── .gitignore
+└── .dockerignore

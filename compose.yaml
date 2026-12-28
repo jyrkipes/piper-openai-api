@@ -1,0 +1,16 @@
+services:
+  piper-openai-api:
+    build: .
+    container_name: piper-openai-api
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - ./voices:/app/voices
+
+    environment:
+      VOICES_DIR: /app/voices
+      DEFAULT_VOICE: fi_FI-harri-medium
+
+    restart: unless-stopped
