@@ -1,5 +1,5 @@
 {
- "git": "95a292c",
+ "git": "cb45102",
  "paivitetty": "2026-12-28",
  "tiedostot": {
   "piper_openai_api/__init__.py": {
@@ -9,14 +9,6 @@
    "param_yli": 0,
    "pitkat_rivit": 0,
    "rivit": 1
-  },
-  "piper_openai_api/app.py": {
-   "ccn_yli": 0,
-   "lint": {},
-   "nloc_yli": 0,
-   "param_yli": 0,
-   "pitkat_rivit": 0,
-   "rivit": 20
   },
   "piper_openai_api/audio.py": {
    "ccn_yli": 0,
@@ -36,21 +28,11 @@
   },
   "piper_openai_api/main.py": {
    "ccn_yli": 0,
-   "lint": {
-    "ruff": 2
-   },
-   "nloc_yli": 0,
-   "param_yli": 0,
-   "pitkat_rivit": 0,
-   "rivit": 80
-  },
-  "piper_openai_api/models.py": {
-   "ccn_yli": 0,
    "lint": {},
    "nloc_yli": 0,
    "param_yli": 0,
    "pitkat_rivit": 0,
-   "rivit": 1
+   "rivit": 73
   },
   "piper_openai_api/piper.py": {
    "ccn_yli": 0,
@@ -58,25 +40,23 @@
    "nloc_yli": 0,
    "param_yli": 0,
    "pitkat_rivit": 0,
-   "rivit": 41
+   "rivit": 31
   },
   "run_docker.sh": {
-   "ccn_yli": 0,
-   "lint": {
-    "shellcheck": 2
-   },
-   "nloc_yli": 0,
-   "param_yli": 0,
-   "pitkat_rivit": 0,
-   "rivit": 7
-  },
-  "test_piper.py": {
    "ccn_yli": 0,
    "lint": {},
    "nloc_yli": 0,
    "param_yli": 0,
    "pitkat_rivit": 0,
-   "rivit": 9
+   "rivit": 7
+  },
+  "tests/test_speech.py": {
+   "ccn_yli": 0,
+   "lint": {},
+   "nloc_yli": 0,
+   "param_yli": 0,
+   "pitkat_rivit": 0,
+   "rivit": 140
   }
  },
  "toisto_pros": 0.0,
