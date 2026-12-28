@@ -1,0 +1,12 @@
+# Laatuprosessin asetukset. Standardi: jyrkipes/laatu standardi/LAATUSTANDARDI.md
+nimi: piper-openai-api
+taso: 2                   # 1 perus, 2 ylläpidetty, 3 tuote
+juuri: .
+sisalla: []               # tyhjä = koko repo; esim. [src, tests, scripts]
+pois: []                  # esim. ["*/data/*"]
+phpstan_taso: 5
+# Tiedostokokorajaa ei sovelleta näihin (muut säännöt koskevat).
+ei_kokorajaa: ["tests/*"]
+# Tiedostokohtainen lisäkasvu riveinä baselinen päälle (siirtymäaikoja varten).
+kasvuvara: {}
+testikomento: .venv/bin/python -m pytest -q
