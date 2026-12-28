@@ -18,8 +18,9 @@ This project provides a lightweight FastAPI server that exposes local Piper voic
 
 ## Requirements
 
-- Python 3.11+
+- Python 3.13+
 - Piper CLI
+- ffmpeg (for output formats other than WAV)
 - Piper voice models
 
 ---
@@ -126,6 +127,13 @@ curl http://localhost:8000/v1/audio/speech \
 
 ---
 
+Optional fields:
+
+- `response_format`: `wav` (default), `mp3`, `opus`, `aac`, `flac` or `pcm`
+- `speed`: 0.5–2.0 (default 1.0)
+
+---
+
 ## Available voices
 
 ```bash
@@ -139,8 +147,8 @@ curl http://localhost:8000/v1/models
 - [x] OpenAI speech endpoint
 - [x] Voice discovery
 - [x] Environment configuration
-- [ ] MP3 output
-- [ ] OGG output
+- [x] Speech speed
+- [x] MP3, Opus (Ogg), AAC, FLAC and PCM output
 - [ ] Streaming audio
 - [ ] Docker image
 - [ ] PyPI package

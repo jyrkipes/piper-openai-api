@@ -1,3 +1,4 @@
+import json
 from pathlib import Path
 from shutil import which
 
@@ -30,6 +31,12 @@ class Settings(BaseSettings):
             self.model_path(voice).exists()
             and self.config_path(voice).exists()
         )
+
+    def length_scale(self, voice: str) -> float:
+        """Return the voice's own length scale (1.0 if its config does not set one)."""
+        config = json.loads(self.config_path(voice).read_text(encoding="utf-8"))
+        return config.get("inference", {}).get("length_scale", 1.0)
+
 
 settings = Settings()
 

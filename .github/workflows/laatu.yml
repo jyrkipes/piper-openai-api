@@ -1,0 +1,29 @@
+# Julkinen repo: ajetaan aina GitHubin koneella, ei omalla ajokoneella.
+# Laatuportti (laatu gate) ajetaan paikallisesti pre-commit-hookissa.
+name: laatu
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: laatu-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  testit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Asennus
+        run: pip install -e ".[dev]"
+      - name: Ruff
+        run: ruff check .
+      - name: Testit
+        run: python -m pytest -q
